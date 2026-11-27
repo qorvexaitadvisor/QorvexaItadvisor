@@ -1,0 +1,6 @@
+{
+  "name": "Qorvexa IT Advisor",
+  "description": "Smart IT. Secure Blockchain. Scalable Future. IT consulting, web & mobile app development, custom software, and blockchain solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
